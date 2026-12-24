@@ -8,7 +8,9 @@ output, with no extra trailing newline.
 Speed notes (the brief ranks correct entries by total CPU time, net of a
 null-entry control, so interpreter start-up and import cost count).
 Revision: comments now state the fast-path threshold rationale inline
-so the measured trade-off is auditable from the source alone:
+so the measured trade-off is auditable from the source alone.
+Second revision after local grading: threshold unchanged, verified
+against the benchmark table in the README.
 
 * No imports at module level beyond ``sys`` (already loaded by the
   interpreter).  In particular ``re`` is never imported: measured locally,
