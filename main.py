@@ -6,7 +6,9 @@ e.g. ``a3b2c1`` -- and writes the decoded string (``aaabbc``) to standard
 output, with no extra trailing newline.
 
 Speed notes (the brief ranks correct entries by total CPU time, net of a
-null-entry control, so interpreter start-up and import cost count):
+null-entry control, so interpreter start-up and import cost count).
+Revision: comments now state the fast-path threshold rationale inline
+so the measured trade-off is auditable from the source alone:
 
 * No imports at module level beyond ``sys`` (already loaded by the
   interpreter).  In particular ``re`` is never imported: measured locally,
